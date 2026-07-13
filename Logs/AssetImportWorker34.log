@@ -1,0 +1,864 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johan" at "2026-07-13T20:36:34.120639Z"
+Built from '6000.0/staging' branch; Version is '6000.0.66f1 (e7adf66625be) revision 15183350'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Core' Language: 'de' Physical Memory: 32491 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-07-13T20:36:34Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.66f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker34
+-projectPath
+C:/Users/johan/Documents/Coding/Unity/YoungCampus3D
+-logFile
+Logs/AssetImportWorker34.log
+-srvPort
+60634
+-job-worker-count
+9
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/johan/Documents/Coding/Unity/YoungCampus3D
+C:/Users/johan/Documents/Coding/Unity/YoungCampus3D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [39060]  Target information:
+
+Player connection [39060]  * "[IP] 192.168.178.150 [Port] 0 [Flags] 2 [Guid] 3286704589 [EditorId] 3286704589 [Version] 1048832 [Id] WindowsEditor(7,DAV-Legion-5i10) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [39060] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [39060] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 9
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.52 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.66f1 (e7adf66625be)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/johan/Documents/Coding/Unity/YoungCampus3D/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5050 Laptop GPU (ID=0x2d98)
+    Vendor:   NVIDIA
+    VRAM:     7822 MB
+    Driver:   32.0.15.8205
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56024
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004895 seconds.
+- Loaded All Assemblies, in  1.355 seconds
+Native extension for WindowsStandalone target not found
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              9d4d4feb53424e8ab7a84f3f261b41f0
+  Correlation Id:          03a3bd169d6117191fba095a10d0378e
+  External correlation Id: 2623495215416167222
+  Machine Id:              Z3Q7O8CXpAmhWSLi5qn/fng763I=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johan" (connect: 0.00s, validation: 0.00s, handshake: 3.55s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johan-notifications" at "2026-07-13T20:36:37.6729347Z"
+[Licensing::Module] Licensing Background thread has ended after 3.55s
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.998 seconds
+Domain Reload Profiling: 2350ms
+	BeginReloadAssembly (584ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (152ms)
+	RebuildNativeTypeToScriptingClass (34ms)
+	initialDomainReloadingComplete (135ms)
+	LoadAllAssembliesAndSetupDomain (445ms)
+		LoadAssemblies (579ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (440ms)
+			TypeCache.Refresh (437ms)
+				TypeCache.ScanAssembly (412ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1000ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (794ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (38ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (249ms)
+			ProcessInitializeOnLoadAttributes (399ms)
+			ProcessInitializeOnLoadMethodAttributes (100ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 9072353752196-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  1.634 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.60 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.428 seconds
+Domain Reload Profiling: 3049ms
+	BeginReloadAssembly (344ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (54ms)
+	RebuildCommonClasses (71ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (73ms)
+	LoadAllAssembliesAndSetupDomain (1103ms)
+		LoadAssemblies (766ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (525ms)
+			TypeCache.Refresh (336ms)
+				TypeCache.ScanAssembly (313ms)
+			BuildScriptInfoCaches (160ms)
+			ResolveRequiredComponents (23ms)
+	FinalizeReload (1429ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (978ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (197ms)
+			ProcessInitializeOnLoadAttributes (684ms)
+			ProcessInitializeOnLoadMethodAttributes (72ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 1.71 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6556 unused Assets / (3.4 MB). Loaded Objects now: 7249.
+Memory consumption went from 135.4 MB to 132.0 MB.
+Total: 11.461400 ms (FindLiveObjects: 0.704400 ms CreateObjectMapping: 0.827300 ms MarkObjects: 7.047300 ms  DeleteObjects: 2.880400 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 390388.498797 seconds.
+  path: Assets/Low Poly Bros/Prefabs/BroModel.prefab
+  artifactKey: Guid(bc2b234c7b4d76d49a003bb63879f1c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Bros/Prefabs/BroModel.prefab using Guid(bc2b234c7b4d76d49a003bb63879f1c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a7fdfda341478edf874651ffea8977c0') in 3.3297366 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 218
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.114982 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Textures/grass/Grass Normal.png
+  artifactKey: Guid(20444c16375012d4889da773510f4a7f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Textures/grass/Grass Normal.png using Guid(20444c16375012d4889da773510f4a7f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1350c1bb287b99d05c78126929de7bb7') in 0.2421977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/vegetation/Flowers.mat
+  artifactKey: Guid(9499c6107f11eb54e91bf81d1cf996c3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/vegetation/Flowers.mat using Guid(9499c6107f11eb54e91bf81d1cf996c3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '40957206ee2534cf7567fe3d8d4b6641') in 0.2464106 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Models/tree/trees 3.fbx
+  artifactKey: Guid(778c1125086113a478549212c2e074e0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Models/tree/trees 3.fbx using Guid(778c1125086113a478549212c2e074e0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f83b7928ff8784ee854609f127070ef6') in 0.0675933 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 36
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Clouds/cloud 3.prefab
+  artifactKey: Guid(c0a2aa3c14cb0bf4198a991b6306ccb5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Clouds/cloud 3.prefab using Guid(c0a2aa3c14cb0bf4198a991b6306ccb5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '111f3ee6d31a5564538e83b2694d1772') in 0.0330111 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/Cloud.mat
+  artifactKey: Guid(eeb7b19e96c7df4498299aa77c4316f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/Cloud.mat using Guid(eeb7b19e96c7df4498299aa77c4316f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4bebb91a82dce9bc762771ece1ce071d') in 0.2469816 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Scene/Terrain Data/TerrainData_722e9bfc-bfc5-405f-ada1-56d084a318f6.asset
+  artifactKey: Guid(33035c15df0d97644b75b93e528b03c1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Scene/Terrain Data/TerrainData_722e9bfc-bfc5-405f-ada1-56d084a318f6.asset using Guid(33035c15df0d97644b75b93e528b03c1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb0f75c6347456db2ed58fc6ae225de0') in 0.0417565 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 64
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Trees/Tree 7.prefab
+  artifactKey: Guid(2db88ccdbbf761049971049deb06b6b6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Trees/Tree 7.prefab using Guid(2db88ccdbbf761049971049deb06b6b6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd098c5f4ec83951496bb42a329a44b8c') in 0.021465 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Textures/grass/Grass Color.png
+  artifactKey: Guid(91bd7d63ffe038a4ab723d2f8ae3c47c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Textures/grass/Grass Color.png using Guid(91bd7d63ffe038a4ab723d2f8ae3c47c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '40dd32d12ea49cb459a7da8420296934') in 0.0289464 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/Artificial/Heat Distortion Mat.mat
+  artifactKey: Guid(a97cc43e235a31b4ca7b7c1d68f859da) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/Artificial/Heat Distortion Mat.mat using Guid(a97cc43e235a31b4ca7b7c1d68f859da) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b1106c2c5d9e7dd5ebc2f1e212fe8363') in 0.2007869 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Models/Vegetation/water flower.fbx
+  artifactKey: Guid(bdca7dbfa451ada41bd22f43568fae63) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Models/Vegetation/water flower.fbx using Guid(bdca7dbfa451ada41bd22f43568fae63) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd98fc05f090ee184d034d40cf7d33f50') in 0.0261713 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Scene/Terrain Data/New Terrain.asset
+  artifactKey: Guid(d84d0cc3427e7bc4bba420ebc6a92865) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Scene/Terrain Data/New Terrain.asset using Guid(d84d0cc3427e7bc4bba420ebc6a92865) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c6c925895975a67750efc0f6743b7228') in 0.058318 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 243
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Prop/Grass.prefab
+  artifactKey: Guid(9003a7a1c2ea88448a9bc9a77ec3c8f4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Prop/Grass.prefab using Guid(9003a7a1c2ea88448a9bc9a77ec3c8f4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd05e3accbb754d91c4cc55c9a82e18a9') in 0.0269007 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Survivalist/StarterAssets/Environment/Art/Materials/Blue_Mat.mat
+  artifactKey: Guid(979aef027a1c86c42a15ce35fce366fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/Environment/Art/Materials/Blue_Mat.mat using Guid(979aef027a1c86c42a15ce35fce366fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '89221177186a3ffe50a1775233d840bd') in 0.0173964 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Survivalist/StarterAssets/Environment/Art/Materials/GridOrange_01_Mat.mat
+  artifactKey: Guid(7ab977a21c92388468ee65ad1c0e5a78) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/Environment/Art/Materials/GridOrange_01_Mat.mat using Guid(7ab977a21c92388468ee65ad1c0e5a78) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7544a2d3f82a0a1c5d62961d6c77cd09') in 0.0214669 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Sfx
+  artifactKey: Guid(f99957d857b6314489a45d0556423fd4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Sfx using Guid(f99957d857b6314489a45d0556423fd4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '361b94bd474a6806e29eb7a7da1e9175') in 0.01813 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Textures/Sand/Sand Color.png
+  artifactKey: Guid(fb6c5be89489f9f4ab848ffd17a7757a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Textures/Sand/Sand Color.png using Guid(fb6c5be89489f9f4ab848ffd17a7757a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '26384213868cec1c01015585c6998e2e') in 0.0286899 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Textures/grass/Grass Layer.terrainlayer
+  artifactKey: Guid(b322947d63167e148b9d8e9adebe8707) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Textures/grass/Grass Layer.terrainlayer using Guid(b322947d63167e148b9d8e9adebe8707) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd9a4a764a8ee9fb522dfbc421600d3ec') in 0.0198167 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Prop/Flower 1.prefab
+  artifactKey: Guid(befcbfcc0efbdf249988ff1f9bdbb377) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Prop/Flower 1.prefab using Guid(befcbfcc0efbdf249988ff1f9bdbb377) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6fde541eca8a9dbb044b426f4667bed2') in 0.021232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Materials/Built-in_RP
+  artifactKey: Guid(13fea38d32aef124ea75bb2f43c5d451) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Materials/Built-in_RP using Guid(13fea38d32aef124ea75bb2f43c5d451) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '61d6677cc36c8f70a5f1c84410a9273a') in 0.0163739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/TutorialInfo/Scripts/Readme.cs
+  artifactKey: Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TutorialInfo/Scripts/Readme.cs using Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9eac25ff8a6d9ee2e74a83864fad8063') in 0.0181947 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Textures/Armature_Arms_Normal.tif
+  artifactKey: Guid(104a45460231b8d4783e0bb2223be28c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Textures/Armature_Arms_Normal.tif using Guid(104a45460231b8d4783e0bb2223be28c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '907905b8b9174a156ddf8dbaa1bbeb7a') in 0.0311301 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Materials/Built-in_RP/M_ArmatureColor_Arms.mat
+  artifactKey: Guid(dcce18b7a5cdb7d43a2cdeb041f727a3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Materials/Built-in_RP/M_ArmatureColor_Arms.mat using Guid(dcce18b7a5cdb7d43a2cdeb041f727a3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '27a311d0e2bc02c2c4bf65e3b56e05b6') in 0.0382108 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Shaders/SubGraphs/Sinewave.shadersubgraph
+  artifactKey: Guid(eb89f1ecdcc355d42ae60361b7e7b5cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Shaders/SubGraphs/Sinewave.shadersubgraph using Guid(eb89f1ecdcc355d42ae60361b7e7b5cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '91829b836e62a5ab6b73c379342bf4d1') in 0.0352584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Sfx/Player_Footstep_08.wav
+  artifactKey: Guid(67c8b33e424ccdc4486edf538ab91c5a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Sfx/Player_Footstep_08.wav using Guid(67c8b33e424ccdc4486edf538ab91c5a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '66712f809b2d1ffa115857d21181ceb8') in 0.0521157 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Trees/Tree 1.prefab
+  artifactKey: Guid(a2d67909a2812e5418007869a0db0268) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Trees/Tree 1.prefab using Guid(a2d67909a2812e5418007869a0db0268) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a080062e801be66896022df439f33f99') in 0.0197391 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Bros
+  artifactKey: Guid(ce2f1534497c5944eb8cf6c2ed552ffa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros using Guid(ce2f1534497c5944eb8cf6c2ed552ffa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2a33c7bd1ecf958d6fe1d630aa51ec41') in 0.0152344 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/Low Poly Bros/Prefabs
+  artifactKey: Guid(30fd25b0e970789499055f26f6ffe277) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Prefabs using Guid(30fd25b0e970789499055f26f6ffe277) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cb7f6de4b4cc4c02f3b06f23d92d2d85') in 0.0151953 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Low Poly Bros/Textures/Face_07.png
+  artifactKey: Guid(307225aac3fa067458fba78c45387250) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Textures/Face_07.png using Guid(307225aac3fa067458fba78c45387250) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '90c3f435de35fa247c9df45983d8e5df') in 0.0260773 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Low Poly Bros/Documentation
+  artifactKey: Guid(f922aed8b623fca4eba9cedc2e95d81d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Documentation using Guid(f922aed8b623fca4eba9cedc2e95d81d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '55856a9dd1bd640c0f0fcd38866d44d4') in 0.0157279 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Survivalist/StarterAssets/InputSystem/StarterAssets.inputsettings.asset
+  artifactKey: Guid(9e7be553448fa2546aea5752021cbcf7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/InputSystem/StarterAssets.inputsettings.asset using Guid(9e7be553448fa2546aea5752021cbcf7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd68f2f9da2254e839a0dfa97c2a02e10') in 0.0249907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Bros/Materials/Face_05.mat
+  artifactKey: Guid(39ed974e04d358c4d98862fd9d86cb66) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Materials/Face_05.mat using Guid(39ed974e04d358c4d98862fd9d86cb66) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c8613431348a3f35ab9f6a77aceb257b') in 0.0202762 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/vegetation/Leaves 2.mat
+  artifactKey: Guid(92973b825e4d42845bd42c9521c4d925) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/vegetation/Leaves 2.mat using Guid(92973b825e4d42845bd42c9521c4d925) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c0ab1c8f3d05b26b566a4f117df822ee') in 0.0184772 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Low Poly Bros/Textures/Face_08.png
+  artifactKey: Guid(aa754bfa6146fd94987a4b184035ec98) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Textures/Face_08.png using Guid(aa754bfa6146fd94987a4b184035ec98) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a7c757ad60b84bedf13311448b80dac1') in 0.0281126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Bros/Textures/Face_16.png
+  artifactKey: Guid(9aeeb2677282ad245b2d7e55b0b3f5bd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Textures/Face_16.png using Guid(9aeeb2677282ad245b2d7e55b0b3f5bd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1495e1034b7ffcf0d807956f5da4e7fe') in 0.0248887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Low Poly Bros/Materials/Face_09.mat
+  artifactKey: Guid(142cabff7d779a94a87fb300ce1e0581) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Materials/Face_09.mat using Guid(142cabff7d779a94a87fb300ce1e0581) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f001ce8e6e8ac7dfc75a8f21107f386a') in 0.0242939 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Low Poly Bros/Materials/Face_03.mat
+  artifactKey: Guid(d0f0b5e51f488dc49aac0c45d3b81bb1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Materials/Face_03.mat using Guid(d0f0b5e51f488dc49aac0c45d3b81bb1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fd4f713040de383ba58036fc1b37a645') in 0.0191913 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Low Poly Bros/Scenes/Bro_Demo_Profiles/Bro_PostProcess Profile.asset
+  artifactKey: Guid(d4b7a8c560c387748b70efab65892b82) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Scenes/Bro_Demo_Profiles/Bro_PostProcess Profile.asset using Guid(d4b7a8c560c387748b70efab65892b82) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '69a71f4ef16131aa558384a1dd8a9ce7') in 0.0155607 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Structure/Bridge Support Extender Pair.prefab
+  artifactKey: Guid(936660a8e5b076948bc5a0bf31bf3013) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Structure/Bridge Support Extender Pair.prefab using Guid(936660a8e5b076948bc5a0bf31bf3013) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '364f1751d40614dcd9f52c0c1cc7c0f1') in 0.0255517 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Textures/Snow
+  artifactKey: Guid(8e3db58ad49d47340bcc2f3f711ffb12) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Textures/Snow using Guid(8e3db58ad49d47340bcc2f3f711ffb12) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '459bcf194f7f800c7da44e9bb4bcade7') in 0.0144522 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Low Poly Bros/Textures/Face_18.png
+  artifactKey: Guid(7f988fa6ab291b640b48af9509145600) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Textures/Face_18.png using Guid(7f988fa6ab291b640b48af9509145600) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '22368b94cf44adc50ed0c8944ebcbc88') in 0.0249588 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Low Poly Bros/Materials/Face_15.mat
+  artifactKey: Guid(ccb011d400276d94f9c624dbfe574c68) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Materials/Face_15.mat using Guid(ccb011d400276d94f9c624dbfe574c68) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7203ae8802368860959b114039574a07') in 0.0187967 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Prop/Grass 2.prefab
+  artifactKey: Guid(dc78be0b59c94b34bbc1c85cdcbe154c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Prop/Grass 2.prefab using Guid(dc78be0b59c94b34bbc1c85cdcbe154c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8f6c73798d6928ba4a4c8855f067a505') in 0.0204788 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Sfx/Player_Footstep_07.wav
+  artifactKey: Guid(dd1af302b8902684d9381de1f2d3a5af) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Sfx/Player_Footstep_07.wav using Guid(dd1af302b8902684d9381de1f2d3a5af) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '37a9c1f4b11292364e292dd2eb4b077e') in 0.0277766 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Low Poly Bros/Models
+  artifactKey: Guid(559c516c86e60124db1932efb4485d8f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Models using Guid(559c516c86e60124db1932efb4485d8f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1564beb069790bed107cf1f4eb57469e') in 0.014819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Structure/Bridge Deck Module V1.prefab
+  artifactKey: Guid(bca5e0b872717f541962b1f6fa5463e2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Structure/Bridge Deck Module V1.prefab using Guid(bca5e0b872717f541962b1f6fa5463e2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '287366448639c9f4c7426d9a0b2b1ea0') in 0.0185628 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Low Poly Bros/Materials/Face_02.mat
+  artifactKey: Guid(00d8d8857c13b964cbc8cc6c062754e5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Materials/Face_02.mat using Guid(00d8d8857c13b964cbc8cc6c062754e5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '50ee648181e1414ea3c4d5083889095d') in 0.0184815 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Low Poly Bros/Scenes
+  artifactKey: Guid(7d458c3e53da13f4999c312bc9490baa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Scenes using Guid(7d458c3e53da13f4999c312bc9490baa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2742e5de7b2323a531be5cf51ac0b542') in 0.0156099 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Survivalist/StarterAssets/Environment/Art/Materials/GreyBlue_Mat.mat
+  artifactKey: Guid(6b911390c5825014e8377183a7837d3f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/Environment/Art/Materials/GreyBlue_Mat.mat using Guid(6b911390c5825014e8377183a7837d3f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ed2985178ff723cc5e238fa8eb0a441e') in 0.0174218 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Low Poly Bros/Materials/Face_08.mat
+  artifactKey: Guid(cd8b6faf28ddb29458a0267cf8b70239) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Materials/Face_08.mat using Guid(cd8b6faf28ddb29458a0267cf8b70239) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5ccb332077bcf7dc35e33a1e622915f4') in 0.0183471 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Low Poly Bros/Materials/Face_12.mat
+  artifactKey: Guid(3f4f76283346cbf4c8fce95a8b9d5095) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Materials/Face_12.mat using Guid(3f4f76283346cbf4c8fce95a8b9d5095) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8d1e2f021c4e6d39dead05bc3dfbfdd2') in 0.0198303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Prop/Flower 3.prefab
+  artifactKey: Guid(9b00c3d990f37ac4bad1e7db080dbcfd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Prop/Flower 3.prefab using Guid(9b00c3d990f37ac4bad1e7db080dbcfd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c4622b1dd240eb3b382e79885c9ca843') in 0.02329 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Structure/Fence.prefab
+  artifactKey: Guid(97d7163118bc10246872db466c417f75) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Structure/Fence.prefab using Guid(97d7163118bc10246872db466c417f75) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e9c3e853cceb969df762b85828571fcd') in 0.0209467 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Textures/Armature_Body_MetallicSmoothness.tif
+  artifactKey: Guid(e73adacd5e8f6fc45a491dbd62e71ead) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/ThirdPersonController/Character/Textures/Armature_Body_MetallicSmoothness.tif using Guid(e73adacd5e8f6fc45a491dbd62e71ead) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6287d89bf5289f9793f0ed6e42ddec80') in 0.0277254 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Survivalist/StarterAssets/Readme.asset
+  artifactKey: Guid(4181bfe715a83e843b7538d750dc57cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/Readme.asset using Guid(4181bfe715a83e843b7538d750dc57cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '087bd17a5a057cf3b19e4f8406089651') in 0.0239756 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Low Poly Bros/Textures/Face_02.png
+  artifactKey: Guid(3ae5d3581e287994183d4a56a12d9b79) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Low Poly Bros/Textures/Face_02.png using Guid(3ae5d3581e287994183d4a56a12d9b79) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a9dc8aea50a2ed011f663af39661e69f') in 0.0267088 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Survivalist/StarterAssets/Environment/Art/Materials/GridBlue_01_Mat.mat
+  artifactKey: Guid(ff188f58422043f489060e28a5e4e0c0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/Environment/Art/Materials/GridBlue_01_Mat.mat using Guid(ff188f58422043f489060e28a5e4e0c0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e9f5877051c60d0dd0bcabc83018a351') in 0.0209053 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 38.943304 seconds.
+  path: Assets/Settings/PC_Renderer.asset
+  artifactKey: Guid(f288ae1f4751b564a96ac7587541f7a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Settings/PC_Renderer.asset using Guid(f288ae1f4751b564a96ac7587541f7a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'faab6cc3a0eb7141fe31e2e91fd81ee8') in 0.0019749 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 1.53 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6540 unused Assets / (3.9 MB). Loaded Objects now: 7400.
+Memory consumption went from 164.0 MB to 160.1 MB.
+Total: 18.681900 ms (FindLiveObjects: 1.081800 ms CreateObjectMapping: 0.806000 ms MarkObjects: 14.010600 ms  DeleteObjects: 2.781400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.937 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 0.92 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.852 seconds
+Domain Reload Profiling: 1789ms
+	BeginReloadAssembly (286ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (28ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (81ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (552ms)
+		LoadAssemblies (432ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (227ms)
+			TypeCache.Refresh (13ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (196ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (853ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (648ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (157ms)
+			ProcessInitializeOnLoadAttributes (422ms)
+			ProcessInitializeOnLoadMethodAttributes (54ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 1.63 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6545 unused Assets / (4.0 MB). Loaded Objects now: 7295.
+Memory consumption went from 170.9 MB to 166.9 MB.
+Total: 10.964000 ms (FindLiveObjects: 0.676200 ms CreateObjectMapping: 0.740600 ms MarkObjects: 6.603400 ms  DeleteObjects: 2.941400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 8.02 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6538 unused Assets / (2.1 MB). Loaded Objects now: 7294.
+Memory consumption went from 171.0 MB to 168.8 MB.
+Total: 37.967100 ms (FindLiveObjects: 5.133400 ms CreateObjectMapping: 1.174300 ms MarkObjects: 25.678400 ms  DeleteObjects: 5.979100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.853 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 1.00 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.806 seconds
+Domain Reload Profiling: 1657ms
+	BeginReloadAssembly (219ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (548ms)
+		LoadAssemblies (406ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (249ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (217ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (807ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (623ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (398ms)
+			ProcessInitializeOnLoadMethodAttributes (59ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (18ms)
+Refreshing native plugins compatible for Editor in 1.76 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6544 unused Assets / (4.2 MB). Loaded Objects now: 7297.
+Memory consumption went from 170.8 MB to 166.6 MB.
+Total: 12.130000 ms (FindLiveObjects: 0.853600 ms CreateObjectMapping: 0.777200 ms MarkObjects: 7.345900 ms  DeleteObjects: 3.151700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 49.231214 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Models/Clouds.fbx
+  artifactKey: Guid(ac085e1eed28fed488761a9967e686dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Models/Clouds.fbx using Guid(ac085e1eed28fed488761a9967e686dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aed44b8ed315b6f1a16a8a27aeeb898b') in 0.8591607 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.631378 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Trees/Tree 4.prefab
+  artifactKey: Guid(a6bfa7926e199b747b96f9f737e9e546) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Trees/Tree 4.prefab using Guid(a6bfa7926e199b747b96f9f737e9e546) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '45c055d1fcf6e67cf50309782b3fdb34') in 0.0318157 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Trees/Tree 7.prefab
+  artifactKey: Guid(2db88ccdbbf761049971049deb06b6b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Prefabs/Nature/Trees/Tree 7.prefab using Guid(2db88ccdbbf761049971049deb06b6b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f9a980d6053d87f5a336e202063950e5') in 0.0238617 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 45.501337 seconds.
+  path: Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/Skybox.mat
+  artifactKey: Guid(fb50d0be0757d1c43b60c9936371a68b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Cody Dreams/Low Poly Stylized Nature/Matereals/Skybox.mat using Guid(fb50d0be0757d1c43b60c9936371a68b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '39a08755b0f131018c4598a8eec58a3c') in 0.6663674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

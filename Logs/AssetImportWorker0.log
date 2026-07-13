@@ -1,0 +1,1005 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.0/staging' branch; Version is '6000.0.66f1 (e7adf66625be) revision 15183350'; Using compiler version '193933523'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johan" at "2026-07-13T20:14:08.756727Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'de' Physical Memory: 32491 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-07-13T20:14:08Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.66f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/johan/Documents/Coding/Unity/YoungCampus3D
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+60634
+-job-worker-count
+9
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/johan/Documents/Coding/Unity/YoungCampus3D
+C:/Users/johan/Documents/Coding/Unity/YoungCampus3D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [14612]  Target information:
+
+Player connection [14612]  * "[IP] 192.168.178.150 [Port] 0 [Flags] 2 [Guid] 3463692551 [EditorId] 3463692551 [Version] 1048832 [Id] WindowsEditor(7,DAV-Legion-5i10) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [14612] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [14612] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 9
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.18 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.66f1 (e7adf66625be)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/johan/Documents/Coding/Unity/YoungCampus3D/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5050 Laptop GPU (ID=0x2d98)
+    Vendor:   NVIDIA
+    VRAM:     7822 MB
+    Driver:   32.0.15.8205
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56576
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.66f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003762 seconds.
+- Loaded All Assemblies, in  0.436 seconds
+Native extension for WindowsStandalone target not found
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              5b7b15052d7f48999de0e2efe1b7947c
+  Correlation Id:          03a3bd169d6117191fba095a10d0378e
+  External correlation Id: 7274345855703564452
+  Machine Id:              Z3Q7O8CXpAmhWSLi5qn/fng763I=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-johan" (connect: 0.00s, validation: 0.00s, handshake: 1.24s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-johan-notifications" at "2026-07-13T20:14:10.0009529Z"
+[Licensing::Module] Licensing Background thread has ended after 1.24s
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.378 seconds
+Domain Reload Profiling: 811ms
+	BeginReloadAssembly (154ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (168ms)
+		LoadAssemblies (150ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (165ms)
+			TypeCache.Refresh (162ms)
+				TypeCache.ScanAssembly (147ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (379ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (316ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (26ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (68ms)
+			ProcessInitializeOnLoadAttributes (161ms)
+			ProcessInitializeOnLoadMethodAttributes (57ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 9072353752196-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.804 seconds
+Refreshing native plugins compatible for Editor in 0.94 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.754 seconds
+Domain Reload Profiling: 1553ms
+	BeginReloadAssembly (181ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (39ms)
+	LoadAllAssembliesAndSetupDomain (530ms)
+		LoadAssemblies (359ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (272ms)
+			TypeCache.Refresh (186ms)
+				TypeCache.ScanAssembly (171ms)
+			BuildScriptInfoCaches (71ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (755ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (563ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (118ms)
+			ProcessInitializeOnLoadAttributes (381ms)
+			ProcessInitializeOnLoadMethodAttributes (51ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.00 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6135 unused Assets / (4.2 MB). Loaded Objects now: 6822.
+Memory consumption went from 131.3 MB to 127.1 MB.
+Total: 7.620400 ms (FindLiveObjects: 0.557000 ms CreateObjectMapping: 0.492800 ms MarkObjects: 4.652500 ms  DeleteObjects: 1.916800 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 389039.519719 seconds.
+  path: Assets/InputSystem_Actions.inputactions
+  artifactKey: Guid(052faaac586de48259a63d0c4782560b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/InputSystem_Actions.inputactions using Guid(052faaac586de48259a63d0c4782560b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ff20acd24eca582d759e8ba294868811') in 0.0320309 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in 13.688 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 1.04 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.783 seconds
+Domain Reload Profiling: 14470ms
+	BeginReloadAssembly (221ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (46ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (13386ms)
+		LoadAssemblies (13188ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (299ms)
+			TypeCache.Refresh (137ms)
+				TypeCache.ScanAssembly (123ms)
+			BuildScriptInfoCaches (141ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (783ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (601ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (131ms)
+			ProcessInitializeOnLoadAttributes (399ms)
+			ProcessInitializeOnLoadMethodAttributes (57ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 1.13 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6533 unused Assets / (5.5 MB). Loaded Objects now: 7239.
+Memory consumption went from 146.7 MB to 141.2 MB.
+Total: 8.078000 ms (FindLiveObjects: 0.506800 ms CreateObjectMapping: 0.353700 ms MarkObjects: 4.470200 ms  DeleteObjects: 2.745700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 1.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6534 unused Assets / (5.5 MB). Loaded Objects now: 7246.
+Memory consumption went from 146.9 MB to 141.4 MB.
+Total: 7.793400 ms (FindLiveObjects: 0.488600 ms CreateObjectMapping: 0.333200 ms MarkObjects: 4.452900 ms  DeleteObjects: 2.517300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 319.297899 seconds.
+  path: Assets/Scenes/SampleScene1.unity
+  artifactKey: Guid(c1470d95da2283946a10ed702595ed48) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/SampleScene1.unity using Guid(c1470d95da2283946a10ed702595ed48) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bf5213110726213a88f9f4ef10beac8f') in 0.0136116 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 21.722678 seconds.
+  path: Assets/Readme.asset
+  artifactKey: Guid(8105016687592461f977c054a80ce2f2) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Readme.asset using Guid(8105016687592461f977c054a80ce2f2) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: '6ef74cfdbadc48f8f916673fa1510639') in 0.3544646 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Survivalist/Prefab/URP.prefab
+  artifactKey: Guid(64c6f49a3779eb14ba1e01898abc0280) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Survivalist/Prefab/URP.prefab using Guid(64c6f49a3779eb14ba1e01898abc0280) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: '68d001df6482fe1365ef2390a18448a6') in 0.3750487 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1080
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Settings/Mobile_RPAsset.asset
+  artifactKey: Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Settings/Mobile_RPAsset.asset using Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: 'ea18899e5ac4398af406aa03d0384252') in 0.0297423 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Survivalist/Survivalist.unity
+  artifactKey: Guid(e9017d5f96b9f09489b4b37e1d6eb914) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Survivalist.unity using Guid(e9017d5f96b9f09489b4b37e1d6eb914) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7fc906c33040ee412c64b1f3619bec9a') in 0.056387 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Cans pack/Prefabs/can.prefab
+  artifactKey: Guid(d1d8476b90274424b9420ef3c0257d94) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Cans pack/Prefabs/can.prefab using Guid(d1d8476b90274424b9420ef3c0257d94) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: '0995bccd07998587895298ab67b0bd8d') in 0.0214412 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000091 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Pants2_Skin2.mat
+  artifactKey: Guid(bdd7a5e0734c2254683f2032e8a7c7f8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Pants2_Skin2.mat using Guid(bdd7a5e0734c2254683f2032e8a7c7f8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'db10289a2155b7d46f69f55f7fb93f1e') in 0.1573368 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Gloves1_Skin2.mat
+  artifactKey: Guid(d9e036f8f88a8c04ab5b0e31a4c8ce1c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Gloves1_Skin2.mat using Guid(d9e036f8f88a8c04ab5b0e31a4c8ce1c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1d18c3abf51c866c3e9c77cbedeb6c5d') in 0.0200968 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Survivalist/Prefab/Survivalist (1).prefab
+  artifactKey: Guid(29275473dc42c1a499187925872e54cb) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Survivalist/Prefab/Survivalist (1).prefab using Guid(29275473dc42c1a499187925872e54cb) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: '0a702457f04c959e9faf93a86ac92698') in 0.1393365 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 197
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Shirt3_Skin2.mat
+  artifactKey: Guid(045cb93dc7a0e034c804738ca833942b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Shirt3_Skin2.mat using Guid(045cb93dc7a0e034c804738ca833942b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4e684a0f9f2f2fc7f439e722b5541561') in 0.0258758 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Survivalist/Materials HDRP/New Universal Render Pipeline Asset_Renderer.asset
+  artifactKey: Guid(6ea487e895f4abe4faae80136f50a5b7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/New Universal Render Pipeline Asset_Renderer.asset using Guid(6ea487e895f4abe4faae80136f50a5b7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6711cd6fd00abd29cdb815bbce6239d2') in 0.1998759 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Survivalist/Materials/Shirt3_Skin3.mat
+  artifactKey: Guid(ed70616142da0fc49b90b7515061ffcf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Shirt3_Skin3.mat using Guid(ed70616142da0fc49b90b7515061ffcf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '376ac324d8103062fb647787ac11a958') in 0.2562359 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Survivalist/Materials/Cap1_Skin1.mat
+  artifactKey: Guid(ca362cd434882e7468146d69e8b14eda) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Cap1_Skin1.mat using Guid(ca362cd434882e7468146d69e8b14eda) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f62dcd82180ee122d0a3f6a35c5339e5') in 0.1790952 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Settings/SampleSceneProfile.asset
+  artifactKey: Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Settings/SampleSceneProfile.asset using Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: '205a6effc8e0e1f9ed8ea52a7f979534') in 0.0774061 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Backpack1_Skin4.mat
+  artifactKey: Guid(1ddc53d882c351049bd35d969f8dc0bd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Backpack1_Skin4.mat using Guid(1ddc53d882c351049bd35d969f8dc0bd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0be77538abc8c6f3ed5fa748bf3b93c0') in 0.1076931 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Cans pack/Prefabs/can tall 2.prefab
+  artifactKey: Guid(49203af9f7278534ebb4ea7060f42843) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Cans pack/Prefabs/can tall 2.prefab using Guid(49203af9f7278534ebb4ea7060f42843) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: '6e2871c61dafa6f8eeee1f8ba6fc5ad8') in 0.0434363 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000160 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Boots3_Skin1.mat
+  artifactKey: Guid(9e0546643c83d104a90ae7ca68392bff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Boots3_Skin1.mat using Guid(9e0546643c83d104a90ae7ca68392bff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '96a9e6f809d1ca35699e072472ccacdf') in 0.0550381 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Survivalist/Materials/Boots3_Skin3.mat
+  artifactKey: Guid(a210e4596a34b764387336c54096ea70) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Boots3_Skin3.mat using Guid(a210e4596a34b764387336c54096ea70) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ffe61cc9ca9ae9988a80e3d8042711fb') in 0.0614338 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Survivalist/Prefab/FPS_Survivalist (2).prefab
+  artifactKey: Guid(807b9c26aab5cc041a7016ea6a998b2a) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Survivalist/Prefab/FPS_Survivalist (2).prefab using Guid(807b9c26aab5cc041a7016ea6a998b2a) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: 'fe3523bbd9cc5ee9316633700055b0ec') in 0.0622862 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 197
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Cans pack/models/meat can round.fbx
+  artifactKey: Guid(bf044d04870c7b646bf41913720e08c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/models/meat can round.fbx using Guid(bf044d04870c7b646bf41913720e08c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4e6bb75a95e01db1ada485bf3b907b48') in 0.1062232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Settings/PC_RPAsset.asset
+  artifactKey: Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/PC_RPAsset.asset using Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '10244722ae3cebf18ccb9d2c6ebf78e9') in 0.1011265 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Cans pack/models/meat can box.fbx
+  artifactKey: Guid(d5812bac2073784458df37083f9e71db) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/models/meat can box.fbx using Guid(d5812bac2073784458df37083f9e71db) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eeebff35fd4dd5b85c2ecfe1db054373') in 0.0359088 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Pants2_Skin1.mat
+  artifactKey: Guid(a227dcb883a1ca04691fdbc20e1405ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Pants2_Skin1.mat using Guid(a227dcb883a1ca04691fdbc20e1405ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '50f77da1dd8e1208abcf9b36b4b6b7a8') in 0.0221759 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Cans pack/models/soda can.fbx
+  artifactKey: Guid(4dd9463162913354e8d317ec0880afe1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/models/soda can.fbx using Guid(4dd9463162913354e8d317ec0880afe1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '47f52f79e9f14625e2ad35d80f03aa12') in 0.061996 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Survivalist/Materials/Boots3_Skin2.mat
+  artifactKey: Guid(2c89187d4215b9f4c83dcefb5456897d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Boots3_Skin2.mat using Guid(2c89187d4215b9f4c83dcefb5456897d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ca46c6c4daff144f511da96a72999ecd') in 0.0506261 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Cans pack/Prefabs/can 2.prefab
+  artifactKey: Guid(f847ce136caed784faa29fd3a1b570bf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/Prefabs/can 2.prefab using Guid(f847ce136caed784faa29fd3a1b570bf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0cbd68c2d708cf220727e32de527527e') in 0.0483786 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Floor.mat
+  artifactKey: Guid(a7038745c94e79b49931d4bb0ca90eaf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Floor.mat using Guid(a7038745c94e79b49931d4bb0ca90eaf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c2af8b87e3e05dcf3310f3e8d96ab2c4') in 0.0249003 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Survivalist/Materials/Cap1_Skin2.mat
+  artifactKey: Guid(177b89c6830906448881f566d8143446) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Cap1_Skin2.mat using Guid(177b89c6830906448881f566d8143446) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd4723b413bcfec8a7ef93ffd48cd550b') in 0.0393816 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Survivalist/Materials/Vest1_Skin2.mat
+  artifactKey: Guid(433800eadcf133e42b71c8c30a6d86e0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Vest1_Skin2.mat using Guid(433800eadcf133e42b71c8c30a6d86e0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '97c454c293a82e1c3c3eff261eb07691') in 0.0585628 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Head1.mat
+  artifactKey: Guid(fc5116b24a68e04498069328a62df292) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Head1.mat using Guid(fc5116b24a68e04498069328a62df292) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3dcbd77c114a72492cf7e86c70de8a41') in 0.0327681 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Survivalist/Materials URP/URP_FPS_Hands1_Skin1.mat
+  artifactKey: Guid(a92c3a3369b862448a6861f1c2f9c5b1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_FPS_Hands1_Skin1.mat using Guid(a92c3a3369b862448a6861f1c2f9c5b1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fb51424f3f52052e9de65f268c2613e3') in 0.0527732 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Cap1_Skin3.mat
+  artifactKey: Guid(52164bfa6fd9ab240bff627ce4c62452) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Cap1_Skin3.mat using Guid(52164bfa6fd9ab240bff627ce4c62452) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b617405a63ef76f7ac27d0bcfc9d9829') in 0.019528 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Survivalist/Materials/Cap1_Skin3.mat
+  artifactKey: Guid(96a5b189e0fdcb74b970135d97057d9a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Cap1_Skin3.mat using Guid(96a5b189e0fdcb74b970135d97057d9a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0da3214539f286f0c91b670ef071f834') in 0.0424716 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Backpack1_Skin1.mat
+  artifactKey: Guid(67e01125e3f35d24ea88a4316b057310) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Backpack1_Skin1.mat using Guid(67e01125e3f35d24ea88a4316b057310) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '18cdb7e48177d1725311941d7ca1ac9e') in 0.0239212 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Pants2_Skin3.mat
+  artifactKey: Guid(116fe99a763e66041a7d0596a9b72544) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Pants2_Skin3.mat using Guid(116fe99a763e66041a7d0596a9b72544) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '703a74ebc71709fb97198508f775013a') in 0.0448915 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Survivalist/Prefab/FPS_Survivalist (1).prefab
+  artifactKey: Guid(8fc0faafcb8253844b019baf5e1f16c2) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Survivalist/Prefab/FPS_Survivalist (1).prefab using Guid(8fc0faafcb8253844b019baf5e1f16c2) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: 'b113081a0eb7479e7015426a4f92e4c3') in 0.0525478 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 197
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Cap1_Skin2.mat
+  artifactKey: Guid(395fd9fdae985024b8e9c65ed877cfce) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Cap1_Skin2.mat using Guid(395fd9fdae985024b8e9c65ed877cfce) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '42e9852c2cd4a69ae57cedb0f15451d7') in 0.0440255 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Shirt3_Skin1.mat
+  artifactKey: Guid(cbe8630e81bbd4d48bd91e920aaec8db) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Shirt3_Skin1.mat using Guid(cbe8630e81bbd4d48bd91e920aaec8db) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6b01135e6d3450f3782c211d860eaf65') in 0.0206491 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Pouches1_Skin3.mat
+  artifactKey: Guid(b5740b5274315c84c894007d708bdc6c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Pouches1_Skin3.mat using Guid(b5740b5274315c84c894007d708bdc6c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd8e2edac1fc3e47cfbc9672a559181e9') in 0.0827872 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Survivalist/Settings/UniversalRenderPipelineGlobalSettings.asset
+  artifactKey: Guid(0ee18baeaa66f1e4ca3764815630cfe6) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Survivalist/Settings/UniversalRenderPipelineGlobalSettings.asset using Guid(0ee18baeaa66f1e4ca3764815630cfe6) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: 'c6645b2fde69f3c8e636014b90d385dd') in 0.0206468 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Survivalist/Materials HDRP/New Universal Render Pipeline Asset_Renderer.asset
+  artifactKey: Guid(6ea487e895f4abe4faae80136f50a5b7) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Survivalist/Materials HDRP/New Universal Render Pipeline Asset_Renderer.asset using Guid(6ea487e895f4abe4faae80136f50a5b7) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: '1ffb5e25af7b9ef3e72a8e25a6de12a7') in 0.0183597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Shirt3_Skin2.mat
+  artifactKey: Guid(57aaf53e7b9319e4189c35b2eb5d3483) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Shirt3_Skin2.mat using Guid(57aaf53e7b9319e4189c35b2eb5d3483) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6eb016111ac1ea2ff4d59968cec5529a') in 0.0458263 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Mini First Person Controller/First Person Controller Minimal.prefab
+  artifactKey: Guid(f2e0b7ae4dae8cf44955bccd3512b213) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Mini First Person Controller/First Person Controller Minimal.prefab using Guid(f2e0b7ae4dae8cf44955bccd3512b213) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: 'd85c68d31012f7f1f3bc49eb5fb3b686') in 0.1451496 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Survivalist/Materials/Backpack1_Skin3.mat
+  artifactKey: Guid(daa8d9ddafbf2c3448faa8e6f2b6ae90) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Backpack1_Skin3.mat using Guid(daa8d9ddafbf2c3448faa8e6f2b6ae90) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fe0ee5bbfb0e67143c3ac2b83648dc28') in 0.0542804 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Pants2_Skin3.mat
+  artifactKey: Guid(315b9206d1b6e5841aa9209f2e1f8b92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Pants2_Skin3.mat using Guid(315b9206d1b6e5841aa9209f2e1f8b92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '83f705f07825226ceacb4567c665189b') in 0.0526885 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Vest1_Skin1.mat
+  artifactKey: Guid(51f173ca9dccfe049bd0657a354ddfe5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Vest1_Skin1.mat using Guid(51f173ca9dccfe049bd0657a354ddfe5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fc78139b136378ada8a1af8a0d3b64b8') in 0.0763986 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Vest1_Skin1.mat
+  artifactKey: Guid(13b98a63cdb3b824090d7911fe076d4b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Vest1_Skin1.mat using Guid(13b98a63cdb3b824090d7911fe076d4b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '066cc3cf7b59b8660135c88c6950be38') in 0.0589367 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Eyes1.mat
+  artifactKey: Guid(e2504a63d3943bd489fdadeb20c11138) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Eyes1.mat using Guid(e2504a63d3943bd489fdadeb20c11138) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1e032236c26c43a368eae653d9edac69') in 0.028423 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Cans pack/models/can small.fbx
+  artifactKey: Guid(d20cd39d55fe76f44866a8f8415b3048) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/models/can small.fbx using Guid(d20cd39d55fe76f44866a8f8415b3048) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '354c02bbc695785cb37264bd91ecd137') in 0.0453897 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Cans pack/Prefabs/soda can.prefab
+  artifactKey: Guid(32613f8bb48411147a34f8c5823dbdc1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/Prefabs/soda can.prefab using Guid(32613f8bb48411147a34f8c5823dbdc1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '83cd4750608fcc7516f9e25beebd6504') in 0.0530499 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Survivalist/Materials/Gloves1_Skin1.mat
+  artifactKey: Guid(7e5e6c8eb72897145ac408f805ab3a7a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Gloves1_Skin1.mat using Guid(7e5e6c8eb72897145ac408f805ab3a7a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '55ae6a9c455de549e35081b83edb61ac') in 0.0690594 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Cans pack/Prefabs/meat can box.prefab
+  artifactKey: Guid(91cff6a981ef349468da6eadb3d0afe1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/Prefabs/meat can box.prefab using Guid(91cff6a981ef349468da6eadb3d0afe1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e3f6b7ce86188ab4248d48a21cb9888') in 0.0284324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Survivalist/Materials/Vest1_Skin1.mat
+  artifactKey: Guid(85442a5678b051043a848d96f57c039d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials/Vest1_Skin1.mat using Guid(85442a5678b051043a848d96f57c039d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f037af144b08f8c794737fa3850fa7c4') in 0.0779847 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Survivalist/Prefab/Survivalist (2).prefab
+  artifactKey: Guid(bae3b6da9f558a04994badd5424cbd6f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Prefab/Survivalist (2).prefab using Guid(bae3b6da9f558a04994badd5424cbd6f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2ec566f7c4d16904129e08e205a20ea5') in 0.0873608 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 186
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Survivalist/Prefab/HDRP.prefab
+  artifactKey: Guid(3fd12c1f51c1ed44cb73355cdc9f5852) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Prefab/HDRP.prefab using Guid(3fd12c1f51c1ed44cb73355cdc9f5852) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a5ce9ca6842ae6616d12b7489c35ce01') in 0.1481159 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1052
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Cans pack/Prefabs/can tall 2.prefab
+  artifactKey: Guid(49203af9f7278534ebb4ea7060f42843) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/Prefabs/can tall 2.prefab using Guid(49203af9f7278534ebb4ea7060f42843) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1cdd20f86487055aa33ecbae37df13b8') in 0.0286777 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Survivalist/Settings/LightingData.asset
+  artifactKey: Guid(917f0db4134e8e445a4f04346ea486ea) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Survivalist/Settings/LightingData.asset using Guid(917f0db4134e8e445a4f04346ea486ea) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: 'd225b2420ee1b994da252a4cf10e028f') in 0.0189255 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_Pouches1_Skin2.mat
+  artifactKey: Guid(85f31a9731bc6934b8bbde32e3362dfa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_Pouches1_Skin2.mat using Guid(85f31a9731bc6934b8bbde32e3362dfa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f837077e54c7617b8df5f0aa4568e1e3') in 0.0248917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Pants2_Skin1.mat
+  artifactKey: Guid(cc095e0331d4a0946aebfd987c33f600) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Pants2_Skin1.mat using Guid(cc095e0331d4a0946aebfd987c33f600) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd1ec2bd2794cb6eb283c12e8fc4faf79') in 0.0588119 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Survivalist/StarterAssets/Readme.asset
+  artifactKey: Guid(4181bfe715a83e843b7538d750dc57cc) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Survivalist/StarterAssets/Readme.asset using Guid(4181bfe715a83e843b7538d750dc57cc) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: '53c3274877f31cdd5b8604c068cd1387') in 0.0180853 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Survivalist/Settings/New Universal Render Pipeline Asset.asset
+  artifactKey: Guid(5ae11392e904e4943ae4feb61608b515) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Survivalist/Settings/New Universal Render Pipeline Asset.asset using Guid(5ae11392e904e4943ae4feb61608b515) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter) -> (artifact id: 'b22b91dcb298b46d8209a263761621bf') in 0.0621168 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset
+  artifactKey: Guid(18dc0cd2c080841dea60987a38ce93fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/UniversalRenderPipelineGlobalSettings.asset using Guid(18dc0cd2c080841dea60987a38ce93fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '056370db097d3dc06f8a3dda2ed7368a') in 0.2396022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Survivalist/Materials HDRP/HDRP_FPS_Hands1_Skin1.mat
+  artifactKey: Guid(443cc63146bff3b44b314de406e8d507) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials HDRP/HDRP_FPS_Hands1_Skin1.mat using Guid(443cc63146bff3b44b314de406e8d507) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3fd749de7ef0a20ef4eb740c47beebae') in 0.0442355 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Mini First Person Controller/Demo/Demo Mini FPC.unity
+  artifactKey: Guid(5f2b90ba65c7b244b875e239d5d42650) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b)
+Start importing Assets/Mini First Person Controller/Demo/Demo Mini FPC.unity using Guid(5f2b90ba65c7b244b875e239d5d42650) Importer(2089858483,3d70f49cd1c2eb9ae422958d1c652c6b) (ScriptedImporter)Opening scene 'Assets/Mini First Person Controller/Demo/Demo Mini FPC.unity additively'
+Loaded scene 'Assets/Mini First Person Controller/Demo/Demo Mini FPC.unity'
+	Deserialize:            3.057 ms
+	Integration:            8.819 ms
+	Integration of assets:  0.006 ms
+	Thread Wait Time:       34.927 ms
+	Total Operation Time:   46.810 ms
+ -> (artifact id: 'dac816295686ffe8f5bc7f1c0c4f5caf') in 0.1908188 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 50
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Boots3_Skin2.mat
+  artifactKey: Guid(0a330e6eee7c9d745b76b538da6b35c8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Boots3_Skin2.mat using Guid(0a330e6eee7c9d745b76b538da6b35c8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'df4d72c23476f50da73bea689e9872f0') in 0.065791 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Head1.mat
+  artifactKey: Guid(e4a33c71948b6a846b08d647bb62280c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Head1.mat using Guid(e4a33c71948b6a846b08d647bb62280c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '581c72b086fc83b9681833d25424158c') in 0.1107347 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Cans pack/textures/textures - can tall/Can tall_Normal_OpenGL.png
+  artifactKey: Guid(6e312013a0d4fa84ba97ba480473f7e0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/textures/textures - can tall/Can tall_Normal_OpenGL.png using Guid(6e312013a0d4fa84ba97ba480473f7e0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3903ec5775f1bbee23a451ce925e6ed2') in 0.1068824 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Cap1_Skin3.mat
+  artifactKey: Guid(99af33f982d11b7438d3a673d4c1c817) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Cap1_Skin3.mat using Guid(99af33f982d11b7438d3a673d4c1c817) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '63acf274a4941ea5b7d94e56fac16317') in 0.4908487 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Cans pack/textures/textures - meat can box old/meat can box old_DefaultMaterial_Emission.png
+  artifactKey: Guid(4a90ebdf25130ca4394c1c1bdc5ab6b3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/textures/textures - meat can box old/meat can box old_DefaultMaterial_Emission.png using Guid(4a90ebdf25130ca4394c1c1bdc5ab6b3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '99e691f617b739eab6d63111d061a705') in 0.1315646 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Cans pack/textures/textures - meat can round/meat can round_DefaultMaterial_AlbedoTransparency.png
+  artifactKey: Guid(659c2e46a92999147943903044924343) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/textures/textures - meat can round/meat can round_DefaultMaterial_AlbedoTransparency.png using Guid(659c2e46a92999147943903044924343) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '17956cbd428488bcebc08b46cbaeced0') in 0.2687161 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Eyes1.mat
+  artifactKey: Guid(d2597d236b82606429a6b105ebaca1c7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Eyes1.mat using Guid(d2597d236b82606429a6b105ebaca1c7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '37c75df254c73a92e2c3ee37b2218130') in 0.0220073 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Cans pack/textures/textures - spam can/spam can.mat
+  artifactKey: Guid(02e85080d5b0be3419a6499535a7f409) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/textures/textures - spam can/spam can.mat using Guid(02e85080d5b0be3419a6499535a7f409) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3d8f77385e5ec8eaf9989c01d029fd15') in 0.0289837 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Cans pack/textures/textures - meat can box old/meat can box old_DefaultMaterial_MetallicSmoothness.png
+  artifactKey: Guid(ef0d33551319fb842aca6b15a684db7c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/textures/textures - meat can box old/meat can box old_DefaultMaterial_MetallicSmoothness.png using Guid(ef0d33551319fb842aca6b15a684db7c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd94581289f7d205f55dd03f5af0c8960') in 0.0324035 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Cans pack/Prefabs/meat can round.prefab
+  artifactKey: Guid(64ef908b7511f1749a4d846b6face8ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/Prefabs/meat can round.prefab using Guid(64ef908b7511f1749a4d846b6face8ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8902df29f0db2bc74e57ecd6b927e030') in 0.0532203 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Mini First Person Controller/Scripts/Components/Jump.cs
+  artifactKey: Guid(8f977f53412d81140ab13b3fca57cca2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Mini First Person Controller/Scripts/Components/Jump.cs using Guid(8f977f53412d81140ab13b3fca57cca2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '83c3ea686b511a3a9f5b1f7210a008b6') in 0.2388845 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Survivalist/Texture/Bottom/T_Military_Pants2_color_skin1.png
+  artifactKey: Guid(9a9b40a7cea1e7e4184b00136abed861) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Texture/Bottom/T_Military_Pants2_color_skin1.png using Guid(9a9b40a7cea1e7e4184b00136abed861) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2ed91970b27e402722e67ec600518f21') in 0.032697 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Settings/DefaultVolumeProfile.asset
+  artifactKey: Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/DefaultVolumeProfile.asset using Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2f0e0620aa889f01cad3a96d8b5c3d41') in 0.0281196 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Survivalist/Prefab/PlayerArmature.prefab
+  artifactKey: Guid(76b9d8179905d454e9bf6dcc847231ce) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Prefab/PlayerArmature.prefab using Guid(76b9d8179905d454e9bf6dcc847231ce) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5ab5ba4b0262fc6f1a374bc2cabcd3a9') in 0.0309076 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Survivalist/Texture/Equip/T_Military_Backpack1_color_skin1.png
+  artifactKey: Guid(24e1524af7b1ad64fb6f33ad17cb8478) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Texture/Equip/T_Military_Backpack1_color_skin1.png using Guid(24e1524af7b1ad64fb6f33ad17cb8478) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cebcf9d98369abae2185c2585acb7925') in 0.0338539 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Survivalist/Texture/Equip/T_Military_Backpack1_ao.png
+  artifactKey: Guid(1f2f5033c35c4e54b9103180985dd9c5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Texture/Equip/T_Military_Backpack1_ao.png using Guid(1f2f5033c35c4e54b9103180985dd9c5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bb111797f9b89e69a41941058aedf481') in 0.0424312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Cans pack/models/meat can box old.fbx
+  artifactKey: Guid(1d82ea04ad24c0b4f9fdcf6cf5c90b00) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cans pack/models/meat can box old.fbx using Guid(1d82ea04ad24c0b4f9fdcf6cf5c90b00) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '62306e17fe94da2b7193a8252eded674') in 0.0393901 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Survivalist/StarterAssets/Environment/Art/Materials/Blue_Mat.mat
+  artifactKey: Guid(979aef027a1c86c42a15ce35fce366fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/Environment/Art/Materials/Blue_Mat.mat using Guid(979aef027a1c86c42a15ce35fce366fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '22dea800caff83092211621f418ca096') in 0.0668512 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Survivalist/Texture/Top/T_Military_Caps1_rough.png
+  artifactKey: Guid(c4277ae4e7f98be41a8e5407b80e77b0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Texture/Top/T_Military_Caps1_rough.png using Guid(c4277ae4e7f98be41a8e5407b80e77b0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3f4e51416db36364c68f61d157d2fb7f') in 0.0315717 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Survivalist/StarterAssets/Environment/Art/Materials/GreyBlue_Mat.mat
+  artifactKey: Guid(6b911390c5825014e8377183a7837d3f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/Environment/Art/Materials/GreyBlue_Mat.mat using Guid(6b911390c5825014e8377183a7837d3f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dfd440b3f1f1f4c6a0abb9dc40deaf6d') in 0.0625743 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Survivalist/StarterAssets/Environment/Art/Materials/Built-in_RP/BuiltInTriplanar_01_Mat.mat
+  artifactKey: Guid(3300a5c4710bac244815734e484b3b90) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/StarterAssets/Environment/Art/Materials/Built-in_RP/BuiltInTriplanar_01_Mat.mat using Guid(3300a5c4710bac244815734e484b3b90) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c9f35943a379aeb65f2564815e6c706') in 0.0596174 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Shirt3_Skin3.mat
+  artifactKey: Guid(689396140f60e7f41a1405d5351e2f19) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Shirt3_Skin3.mat using Guid(689396140f60e7f41a1405d5351e2f19) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9aa7dc709ed26cf9d21e9a845cbb931f') in 0.0638274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Survivalist/Texture/Bottom/T_Military_Pants2_color_skin3.png
+  artifactKey: Guid(b1e3872599fad1644abc8a40d93fde92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Texture/Bottom/T_Military_Pants2_color_skin3.png using Guid(b1e3872599fad1644abc8a40d93fde92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f14e1733fd5426ce98ce3ef4d225ea88') in 0.0334867 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Survivalist/Materials URP/URP_Gloves1_Skin2.mat
+  artifactKey: Guid(246bdadbf19ef27498ed6bb60ce05e75) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Survivalist/Materials URP/URP_Gloves1_Skin2.mat using Guid(246bdadbf19ef27498ed6bb60ce05e75) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '606f9c8cdef64caf17711e24f0c4de77') in 0.0472333 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+Editor requested this worker to shutdown with reason: balancing worker count downwards
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
